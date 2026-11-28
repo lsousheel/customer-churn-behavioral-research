@@ -1,0 +1,20 @@
+{
+  "train_v2.csv.7z": {
+    "bytes": 32818991,
+    "sha256": "683158156862e2267af20fd279ca9c21a129d4b4c27da9445bdb1a1314387e69",
+    "source": "https://www.kaggle.com/api/v1/competitions/data/download/kkbox-churn-prediction-challenge/train_v2.csv.7z",
+    "downloaded_utc": "2026-11-28T13:47:00Z"
+  },
+  "transactions.csv.7z": {
+    "bytes": 707508779,
+    "sha256": "ff273f50f8e690c7ec94b05ab2bc34cc54aba3652fb3df981c6dcdaeb76b42f6",
+    "source": "https://www.kaggle.com/api/v1/competitions/data/download/kkbox-churn-prediction-challenge/transactions.csv.7z",
+    "downloaded_utc": "2026-11-28T13:47:18Z"
+  },
+  "user_logs.csv.7z": {
+    "bytes": 7136060375,
+    "sha256": "2d21a83ddeeaf508ebce4508d0a86a541ce4cec45c054cde8e73ff1f3f58ff35",
+    "source": "https://www.kaggle.com/api/v1/competitions/data/download/kkbox-churn-prediction-challenge/user_logs.csv.7z",
+    "downloaded_utc": "2026-11-28T13:50:10Z"
+  }
+}

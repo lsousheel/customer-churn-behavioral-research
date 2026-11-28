@@ -1,0 +1,55 @@
+{
+  "dataset": {
+    "rows": 3150,
+    "churned": 495,
+    "duplicate_rows": 300,
+    "full_predictor_profiles_with_different_labels": 14,
+    "age_values": [
+      15,
+      25,
+      30,
+      45,
+      55
+    ]
+  },
+  "verified_empirical_claims": {
+    "complaint_churn_rate": {
+      "numerator": 200,
+      "denominator": 241,
+      "value": 0.8298755186721992
+    },
+    "silent_share_of_churners": {
+      "numerator": 295,
+      "denominator": 495,
+      "value": 0.5959595959595959
+    },
+    "operational_auc": 0.9679952354773684,
+    "complaint_ablation": {
+      "auc_delta": 0.01962616822429908,
+      "lower": 0.00588462094201371,
+      "upper": 0.035698321756447056
+    },
+    "reduced_profile_sensitivity": {
+      "overlapping_reduced_profiles": 8,
+      "excluded_test_records": 15,
+      "retained_test_records": 622,
+      "retained_churn_outcomes": 92,
+      "operational_auc": 0.969739540607055,
+      "without_complaints_auc": 0.948390073831009,
+      "auc_delta": 0.02134946677604599,
+      "delta_lower": 0.007218601974692734,
+      "delta_upper": 0.038311330032534056
+    },
+    "failure_reversal": "Descriptive directions persist; held-out within-usage intervals include zero"
+  },
+  "unsupported_claims_excluded": [
+    "Causal psychological mechanisms",
+    "AUC as classification accuracy",
+    "Generalizable deployment performance",
+    "Measured retention benefit",
+    "Comparative Claude hallucination rate",
+    "Data-imposed SaaS performance ceiling"
+  ],
+  "ai_assistance": "Code, exploratory analysis and drafting assisted by AI; no Claude evaluation performed",
+  "source_sha256": "90d5fb6bd1630cd4de4b4d28fcf8b4cb92a8f6ab7484605b0799d47386f7dbe1"
+}

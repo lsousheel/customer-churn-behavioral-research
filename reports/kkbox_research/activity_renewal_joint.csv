@@ -1,0 +1,5 @@
+activity,auto_renew,n,churners,rate
+No recent logs,0,31,27,0.8709677419354839
+No recent logs,1,2515,163,0.06481113320079523
+At least 20 recent days,0,672,215,0.31994047619047616
+At least 20 recent days,1,3044,115,0.03777923784494087

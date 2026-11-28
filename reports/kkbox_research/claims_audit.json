@@ -1,0 +1,214 @@
+{
+  "data": {
+    "label_rows": 970960,
+    "label_churn_count": 87330,
+    "sample_rows": 60000,
+    "sample_churn_count": 5442,
+    "seed": 42,
+    "cutoff": 20170228,
+    "window_start": 20170104,
+    "window_split": 20170201,
+    "sample_ids_sha256": "f1ea028c8a2c9b9c4c52cb5b001647a21efaf29581a7b56e33aa95a8db407fe6",
+    "transactions": {
+      "source_rows": 21547746,
+      "retained_rows": 932586,
+      "source_min_date": 20150101,
+      "source_max_date": 20170228
+    },
+    "listening": {
+      "source_rows": 392106543,
+      "retained_rows": 1458737,
+      "source_min_date": 20150101,
+      "source_max_date": 20170228
+    },
+    "transaction_exact_duplicates": 179,
+    "log_exact_duplicates": 0,
+    "log_duplicate_user_dates": 0,
+    "invalid_daily_seconds_rows": 338,
+    "users_without_transactions": 147,
+    "users_without_window_logs": 11724,
+    "feature_missing_counts": {
+      "is_churn": 0,
+      "transaction_count": 0,
+      "cancel_count": 0,
+      "last_auto_renew": 147,
+      "last_cancel": 147,
+      "last_plan_days": 147,
+      "last_price": 147,
+      "last_paid": 147,
+      "latest_event_count": 147,
+      "has_transactions": 0,
+      "first_transaction_days_before_cutoff": 147,
+      "last_transaction_days_before_cutoff": 147,
+      "last_expiry_min_days_before_cutoff": 147,
+      "last_expiry_max_days_before_cutoff": 147,
+      "previous_active_days": 0,
+      "previous_seconds": 4,
+      "previous_daily_unique_sum": 0,
+      "recent_active_days": 0,
+      "recent_seconds": 4,
+      "recent_daily_unique_sum": 0,
+      "active_days_change": 0,
+      "seconds_log_change": 7,
+      "prior_active": 0,
+      "decline": 0,
+      "days_since_listening": 0
+    },
+    "features_sha256": "64f461bf5bf345d7c6f02ef2cf5bfd3d40afe418e68bf104698d59d604d07d0d"
+  },
+  "test_metrics": {
+    "prevalence": {
+      "roc_auc": 0.5,
+      "average_precision": 0.0906666666666666,
+      "log_loss": 0.3040775437406512,
+      "brier": 0.0824462229938271,
+      "f1": 0.0,
+      "precision": 0.0,
+      "recall": 0.0,
+      "threshold": 0.5
+    },
+    "transactions": {
+      "roc_auc": 0.9075622190087548,
+      "average_precision": 0.6818862978193787,
+      "log_loss": 0.1702441682210209,
+      "brier": 0.0462735444307327,
+      "f1": 0.6338371526084836,
+      "precision": 0.6749740394600208,
+      "recall": 0.5974264705882353,
+      "threshold": 0.3305539190769195
+    },
+    "recent": {
+      "roc_auc": 0.9135295768554856,
+      "average_precision": 0.6907783168590717,
+      "log_loss": 0.1676885452740317,
+      "brier": 0.0456914380192756,
+      "f1": 0.6376125059213643,
+      "precision": 0.6578690127077224,
+      "recall": 0.6185661764705882,
+      "threshold": 0.3085218667984009
+    },
+    "changes": {
+      "roc_auc": 0.9130355679661892,
+      "average_precision": 0.6859375060010228,
+      "log_loss": 0.1683840642009993,
+      "brier": 0.0458271689713001,
+      "f1": 0.6325023084025854,
+      "precision": 0.6354359925788498,
+      "recall": 0.6295955882352942,
+      "threshold": 0.2781471014022827
+    },
+    "no_duration": {
+      "roc_auc": 0.9128905239240124,
+      "average_precision": 0.686338684900964,
+      "log_loss": 0.1683785931645395,
+      "brier": 0.0458337441086769,
+      "f1": 0.6354961832061069,
+      "precision": 0.6607142857142857,
+      "recall": 0.6121323529411765,
+      "threshold": 0.2931407392024994
+    }
+  },
+  "intervals": {
+    "prevalence_auc": [
+      0.5,
+      0.5
+    ],
+    "transactions_auc": [
+      0.8965156617078288,
+      0.9183944444872253
+    ],
+    "recent_auc": [
+      0.902666378918748,
+      0.9238745009604042
+    ],
+    "changes_auc": [
+      0.9022066660081909,
+      0.9233698137657623
+    ],
+    "no_duration_auc": [
+      0.9022272163915164,
+      0.9231373482323297
+    ],
+    "changes_minus_transactions_auc": [
+      0.0017018594037517545,
+      0.009249321704876148
+    ],
+    "changes_minus_transactions_log_loss": [
+      -0.003353213889899944,
+      -0.00025102632637382456
+    ],
+    "changes_minus_recent_auc": [
+      -0.0018389510789178025,
+      0.0007931699795276164
+    ],
+    "changes_minus_recent_log_loss": [
+      -4.3396522330749165e-05,
+      0.001438141811950997
+    ]
+  },
+  "followup_risk_differences": [
+    {
+      "group": "All settings",
+      "risk_difference": 0.017513401140252,
+      "low": -0.0037587797147717,
+      "high": 0.0409978505535226
+    },
+    {
+      "group": "Auto-renew on",
+      "risk_difference": 0.0220448276289137,
+      "low": 0.0045327592863092,
+      "high": 0.0412850683642913
+    },
+    {
+      "group": "Auto-renew off",
+      "risk_difference": 0.1643442622950819,
+      "low": 0.0590110702685469,
+      "high": 0.2790559672395115
+    }
+  ],
+  "followup_joint_rates": [
+    {
+      "activity": "No recent logs",
+      "auto_renew": 0,
+      "n": 31,
+      "churners": 27,
+      "rate": 0.8709677419354839
+    },
+    {
+      "activity": "No recent logs",
+      "auto_renew": 1,
+      "n": 2515,
+      "churners": 163,
+      "rate": 0.0648111332007952
+    },
+    {
+      "activity": "At least 20 recent days",
+      "auto_renew": 0,
+      "n": 672,
+      "churners": 215,
+      "rate": 0.3199404761904761
+    },
+    {
+      "activity": "At least 20 recent days",
+      "auto_renew": 1,
+      "n": 3044,
+      "churners": 115,
+      "rate": 0.0377792378449408
+    }
+  ],
+  "evidence_paths": [
+    "metrics.csv",
+    "segments.csv",
+    "adjusted_associations.csv",
+    "data_audit.json",
+    "decline_risk_differences.csv",
+    "activity_renewal_joint.csv",
+    "renewal_composition.csv"
+  ],
+  "excluded_claims": [
+    "causal psychological reasons",
+    "future-month validation",
+    "intervention effectiveness",
+    "empirical Claude comparison"
+  ]
+}

@@ -1,0 +1,36 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+.env
+.env.*
+!.env.example
+kaggle.json
+*.pem
+*.key
+
+# Keep source datasets and individual-level derivatives local.
+# Aggregate reports, provenance documentation and original models are retained.
+data/**/*.csv
+data/**/*.gz
+data/**/*.7z
+data/**/*.npz
+reports/**/holdout_predictions.csv
+reports/**/*.npz
+
+# Jupyter
+.ipynb_checkpoints/
+
+# macOS
+.DS_Store
+
+# PyCharm / IntelliJ
+.idea/
+*.iml
+
+# KKBox competition data must stay local to authorized participants
+data/raw/kkbox/
+data/processed/kkbox/
+models/kkbox/
+.tools/
+research/kkbox/WSDMChurnLabeller.scala

@@ -1,0 +1,11 @@
+{
+  "overlapping_reduced_profiles": 8,
+  "excluded_test_records": 15,
+  "retained_test_records": 622,
+  "retained_churn_outcomes": 92,
+  "operational_auc": 0.969739540607055,
+  "without_complaints_auc": 0.948390073831009,
+  "auc_delta": 0.02134946677604599,
+  "delta_lower": 0.007218601974692734,
+  "delta_upper": 0.038311330032534056
+}

@@ -1,0 +1,12 @@
+{
+  "complaint_difference": {
+    "complaint_risk_difference": 0.728466099627854,
+    "lower": 0.6778499890638243,
+    "upper": 0.7773477299776482
+  },
+  "paired_model_ablation": {
+    "auc_delta": 0.01962616822429908,
+    "lower": 0.00588462094201371,
+    "upper": 0.035698321756447056
+  }
+}
